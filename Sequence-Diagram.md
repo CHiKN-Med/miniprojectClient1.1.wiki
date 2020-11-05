@@ -1,1 +1,2 @@
-INSERT SEQUENCE DIAGRAM
+![SEQUENCE DIAGRAM](link til billede)
+
