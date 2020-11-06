@@ -36,7 +36,7 @@ In sprint 2, several GUI measures was examined by all the developers. Scene Buil
 
 During sprint 3, it was decided that two new repositories were needed and the old one had to be scrapped. The old Chi Khoa made new repositories for the server and the client, as well as all the branches each member could individually work on. Chi Khoa and Emil collaborated on the server part in order to understand how the client corresponded with the server. All classes, behavior and methods were transferred from the old repository to the new one by Emil and Chi, and was optimized to correctly correspond with the server. Franciska, Lukas and Niels collaborated on the design, and each member was individually assigned to make different scenes. All interactions e.g. button-behavior, EventHandler, actionEvents was made by the design team. Emil made the chat lobby function through FXML design, and the display winner function was created by Emil. Franciska and Lukas worked on the quiz class in the server repository. 
 
-![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%2010.57.47%20AM.png)
+![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint3.png?raw=true)
 
 **SPRINT 4: Bug fixing and adding further game mechanics**
 
