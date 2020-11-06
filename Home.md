@@ -9,4 +9,10 @@ During the early phase of the project, the group brainstormed various ideas for 
 
 ## 3) Implementation:
 For the implementation, the application was written in Java. 
+`    public AnchorPane scene0;
+    public AnchorPane scene1;
+    public AnchorPane scene2;
+    public AnchorPane scene3;
+    public AnchorPane scene4;
+    public AnchorPane scene5;`
 
