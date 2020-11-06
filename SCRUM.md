@@ -38,7 +38,7 @@ During sprint 3, it was decided that two new repositories were needed and the ol
 
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%2010.57.47%20AM.png)
 
-**SPRINT 4: Bug fixing and adding game further game mechanic**
+**SPRINT 4: Bug fixing and adding further game mechanics**
 
 02.11.2020-06.11.2020
 
