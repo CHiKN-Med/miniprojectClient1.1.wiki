@@ -24,7 +24,7 @@ During the first sprint Chi Khoa created and set up the repository for the game.
 
 15.09-04.10.2020
 
-![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.28.02%20Second%20Sprint.png)
+![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint2.png?raw=true)
 
 
 **SPRINT 3: Setting up Client and Server projects and designing GUI**
