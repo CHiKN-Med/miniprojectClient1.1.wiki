@@ -31,7 +31,7 @@ During the first sprint Chi Khoa created and set up the repository for the game.
 
 25.10.2020-01.11.2020 
 
-![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%2010.57.47%20AM.png)
+![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint3.png?raw=true)
 
 **SPRINT 4: Bug fixing and adding game further game mechanic**
 
