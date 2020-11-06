@@ -1,13 +1,13 @@
-A total of four sprints has been made throughout this project. There have been a total of 5 contributors in this project, although GitHub registers 6 in the client and 7 in the server. Below, it will be explained which Git account belongs to each member of the project group, and who has duplicates in GitHub.
+A total of four sprints has been made throughout this project. There have been a total of 5 contributors for the project, although GitHub registers 6 in the client and 7 in the server. Below, it will be explained which Git account belongs to each member of the project group, and who had duplicates in GitHub.
 
 The developers of the client and server repository are the following:
 https://github.com/CHiKN-Med/miniprojectServer
 
-Emil (fdgfdg and esha1995)
-Chi Khoa (Chikidik and CHiKN-Med)
-Niels Henrik (Futjiapples) 
-Lukas (lukaslmfdk)
-Franciska (Francis-KI)
+* Emil (fdgfdg and esha1995)<bg>
+* Chi Khoa (Chikidik and CHiKN-Med)<bg>
+* Niels Henrik (Futjiapples)<bg>
+* Lukas (lukaslmfdk)<bg>
+* Franciska (Francis-KI)<bg>
 
 
 
@@ -34,7 +34,7 @@ In sprint 2, several GUI measures was examined by all the developers. Scene Buil
 
 25.10.2020-01.11.2020 
 
-During the sprint 3, it was decided that two new repositories needed to be created and the old one had to be scrapped. Chi Khoa made the repositories for the server and the client and all the branches each members could individually work on. Chi and Emil joined forces on the server part in order to understand how the client corresponded with the server. All of the classes, behavior and methods was transferred from the old repository to the new by Emil and Chi and it was tweaked to correspond with the server. Franciska, Lukas and Niels grouped up with the design part and each of the member was individually assigned to make different each of the scenes. All the interactions e.g button-behaviour, EventHandler, actionEvents was made by the design team. Emil made the chat lobby function with the FXML design, and the display winner for the quiz game was created by Emil. Franciska and Lukas made the quizz class in the server repository. 
+During sprint 3, it was decided that two new repositories were needed and the old one had to be scrapped. The old Chi Khoa made new repositories for the server and the client, as well as all the branches each member could individually work on. Chi Khoa and Emil collaborated on the server part in order to understand how the client corresponded with the server. All classes, behavior and methods were transferred from the old repository to the new one by Emil and Chi, and was optimized to correctly correspond with the server. Franciska, Lukas and Niels collaborated on the design, and each member was individually assigned to make different scenes. All interactions e.g. button-behavior, EventHandler, actionEvents was made by the design team. Emil made the chat lobby function through FXML design, and the display winner function was created by Emil. Franciska and Lukas worked on the quiz class in the server repository. 
 
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%2010.57.47%20AM.png)
 
