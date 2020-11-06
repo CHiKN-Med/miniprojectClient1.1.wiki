@@ -1,4 +1,4 @@
-**SPRINT 1: Brainstorming project, initial UMLs and create starting classes **
+**SPRINT 1: Brainstorming project, initial UMLs and create starting classes**
 
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.27.20%20First%20Spring.png)
 **SPRINT 2: Implementing GUI and UML diagram**
