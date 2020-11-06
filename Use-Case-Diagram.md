@@ -1,1 +1,2 @@
 ![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Use%20Case.jpg?raw=true)
+![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/UseCaseDescriptionMiniProject.png?raw=true)
