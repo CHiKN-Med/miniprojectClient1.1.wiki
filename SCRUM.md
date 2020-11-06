@@ -1,5 +1,6 @@
 SPRINT 1: Brainstorming project and initial UMLs
-!Screen Shot 2020-11-06 at 9.27.20 First Spring.png!
+
+![](Screen Shot 2020-11-06 at 9.27.20 First Spring.png)
 
 
 SPRINT 2: Write quiz game
