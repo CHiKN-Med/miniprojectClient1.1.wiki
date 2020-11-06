@@ -15,26 +15,31 @@ Franciska (Francis-KI)
 
 09.09.2020 - 14.09.2020
 
-During the first sprint Chi Khoa created and set up the repository for the game.  All the developers equally discussed and made the initial UML for the current game. The game was firstly created as a console-based game
+During the first sprint Chi Khoa created and set up the repository for the game.  All the developers equally discussed and made the initial UML for the current game. The game was firstly created as a console-based game by Emil as a low-fi prototype. Game rules and structure were discussed and decided collectively on a whiteboard.
 
-![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/SPRint1Rigtig.png?raw=true)
+![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.27.20%20First%20Spring.png)
 
 
 **SPRINT 2: Implementing GUI and UML diagram**
 
 15.09-04.10.2020
 
-![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint2.png?raw=true)
+In sprint 2, several GUI measures was examined by all the developers. Scene Builder was jointly agreed upon as a tool to make the design for the game. 
+
+
+![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.28.02%20Second%20Sprint.png)
 
 
 **SPRINT 3: Setting up Client and Server projects and designing GUI**
 
 25.10.2020-01.11.2020 
 
-![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint3.png?raw=true)
+During the spring 3, it was decided that two new repositories needed to be created and the old one had to be scrapped. Chi Khoa made the repositories for the server and the client and all the branches each members could individually work on. Chi and Emil joined forces on the server part in order to understand how the client corresponded with the server. Franciska, Lukas and Niels grouped up 
+
+![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%2010.57.47%20AM.png)
 
 **SPRINT 4: Bug fixing and adding game further game mechanic**
 
 02.11.2020-06.11.2020
 
-![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint4.png?raw=true)
+![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.29.25%20Fifth%20Sprint.png)
