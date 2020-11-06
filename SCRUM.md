@@ -42,4 +42,6 @@ During the sprint 3, it was decided that two new repositories needed to be creat
 
 02.11.2020-06.11.2020
 
+The last and final sprint focused on optimizing the application and fixing known bugs. 
+
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.29.25%20Fifth%20Sprint.png)
