@@ -10,12 +10,9 @@
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.28.02%20Second%20Sprint.png)
 
 25.10.2020-01.11.2020 
-**SPRINT 3: Setting up Client and Server projects**
+**SPRINT 3: Setting up Client and Server projects and designing GUI**
+![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%2010.57.47%20AM.png)
 
-![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Screen%20Shot%202020-11-06%20at%209.28.25%20Third%20Sprint.png?raw=true)
-**SPRINT 3: Designing GUI**
-
-![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.28.39%20Fourth%20Sprint.png)
 **SPRINT 4: Bug fixing and adding game further game mechanic**
 
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.29.25%20Fifth%20Sprint.png)
