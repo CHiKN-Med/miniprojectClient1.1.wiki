@@ -2,8 +2,8 @@
 
 09.09.2020 - 14.09.2020
 
-![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.27.20%20First%20Spring.png)
 
+![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint1.png?raw=true)
 
 **SPRINT 2: Implementing GUI and UML diagram**
 
