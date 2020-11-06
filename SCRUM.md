@@ -42,6 +42,7 @@ During the sprint 3, it was decided that two new repositories needed to be creat
 
 02.11.2020-06.11.2020
 
-The last and final sprint focused on optimizing the application and fixing known bugs. 
-
+The last and final sprint focused on optimizing the application and fixing known bugs. Lukas focused on developing a start page for entering preferred IP address or Localhost, as well as creating code for general usability and buttons for options within the first few scenes of the GUI. Lukas additionally focused on implementing a function to randomize the order of questions.  
+Niels Henrik worked on the game mode, creating several other questions and also creating button functionality for better usability. Franciska, Emil and Chi focused on fixing known bugs and testing functionality.
+The whole project group was involved in the documentation process and the creation of the report. 
 ![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.29.25%20Fifth%20Sprint.png)
