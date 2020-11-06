@@ -1,9 +1,24 @@
+A total of four sprints has been made throughout this project. There have been a total of 5 contributors in this project, although GitHub registers 6 in the client and 7 in the server. Below, it will be explained which Git account belongs to each member of the project group, and who has duplicates in GitHub.
+
+The developers of the client and server repository are the following:
+https://github.com/CHiKN-Med/miniprojectServer
+
+Emil (fdgfdg and esha1995)
+Chi Khoa (Chikidik and CHiKN-Med)
+Niels Henrik (Futjiapples) 
+Lukas (lukaslmfdk)
+Franciska (Francis-KI)
+
+
+
 **SPRINT 1: Brainstorming project, initial UMLs and create starting classes**
 
 09.09.2020 - 14.09.2020
 
+During the first sprint Chi Khoa created and set up the repository for the game.  All the developers equally discussed and made the initial UML for the current game. The game was firstly created as a console-based game
 
-![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/Sprint1.png?raw=true)
+![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.27.20%20First%20Spring.png)
+
 
 **SPRINT 2: Implementing GUI and UML diagram**
 
