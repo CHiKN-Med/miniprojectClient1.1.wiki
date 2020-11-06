@@ -17,7 +17,7 @@ Franciska (Francis-KI)
 
 During the first sprint Chi Khoa created and set up the repository for the game.  All the developers equally discussed and made the initial UML for the current game. The game was firstly created as a console-based game
 
-![](https://raw.githubusercontent.com/CHiKN-Med/miniprojectClient1.1/main/diagrams/Screen%20Shot%202020-11-06%20at%209.27.20%20First%20Spring.png)
+![](https://github.com/CHiKN-Med/miniprojectClient1.1/blob/main/diagrams/SPRint1Rigtig.png?raw=true)
 
 
 **SPRINT 2: Implementing GUI and UML diagram**
